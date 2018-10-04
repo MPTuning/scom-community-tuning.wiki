@@ -1,6 +1,6 @@
 ### [Home](https://github.com/MPTuning/scom-community-tuning/wiki)
 
-### [Glossary](https://github.com/MPTuning/scom-community-tuning/wiki/Glossary)
+### [Glossary](Glossary)
 
 ### Components
 * [**Override Collections**](Override-Collections)
